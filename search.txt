@@ -1,0 +1,3 @@
+Room Search Feature 
+Users can search rooms by type. 
+Users can check room availability. 
