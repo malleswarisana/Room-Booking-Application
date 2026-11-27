@@ -1,2 +1,2 @@
 # Room Booking Application 
-Project Status: Initial Version 
+Booking Policy: Availability must be checked 
